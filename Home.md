@@ -2,7 +2,7 @@ Cabeçalho com nome/matrícula dos integrantes do grupo, nome do projeto, escopo
 
 ## Integrantes:
 * Eduardo Pereira Policarpo Ferreira - 190026987 - **Scrum Master**
-* Enzo Morrone - xxxxxxxxx - ****
+* Enzo Morrone de Azevedo Muniz - 221035442
 * Gabriel Brito de França -  211020867
 * Laura Marques de Souza - 211068397
 *
