@@ -5,7 +5,7 @@
 * Enzo Morrone de Azevedo Muniz (221035442)
 * Gabriel Brito de França (211020867)
 * Laura Marques de Souza (211068397)
-* () - **Project Owner**
+* Luis Guilherme Dias Souza (221020931) - **Project Owner**
 
 Este projeto tem como objetivo o desenvolvimento de uma aplicação web que permite que alunos, professores e coordenadores de cursos do CIC possam criar e responder formulários de avaliação de atividades acadêmicas.
 
@@ -25,5 +25,3 @@ Para o _sprint 1_, onde são desenvolvidas as histórias de usuários utilizando
 
 Do _sprint 2_ em diante, onde é feito o desenvolvimento da aplicação em si, será adotado o seguinte modelo de branching:
 * A partir da branch do sprint, cada membro fará uma branch própria para o desenvolvimento da funcionalidade da qual é responsável. Ao finalizar uma tarefa, deve ser aberto um pull request para a branch do sprint.
-
-Lembre-se de atribuir os pontos para as histórias de usuário para o cálculo da métrica velocity.
